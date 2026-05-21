@@ -42,32 +42,32 @@ const companyData = {
   
   values: [
     {
-      icon: "🛡️",
+      icon: '<i class="fa-solid fa-shield-halved"></i>',
       title: "Reliability",
       description: "Dependable services you can trust 24/7"
     },
     {
-      icon: "⚡",
+      icon: '<i class="fa-solid fa-medal"></i>',
       title: "Professionalism",
       description: "Trained staff with global standards"
     },
     {
-      icon: "🔒",
+      icon: '<i class="fa-solid fa-lock"></i>',
       title: "Safety",
       description: "Your security is our top priority"
     },
     {
-      icon: "📚",
+      icon: '<i class="fa-solid fa-graduation-cap"></i>',
       title: "Training & Development",
       description: "Continuous skill enhancement programs"
     },
     {
-      icon: "✅",
+      icon: '<i class="fa-solid fa-circle-check"></i>',
       title: "Compliance",
       description: "Full statutory and legal compliance"
     },
     {
-      icon: "⭐",
+      icon: '<i class="fa-solid fa-star"></i>',
       title: "Client Satisfaction",
       description: "Exceeding expectations every time"
     }
@@ -182,7 +182,7 @@ const services = [
     id: "security",
     name: "Professional Security Services",
     shortDesc: "Skilled and reliable manned security professionals ensuring complete protection",
-    icon: "🛡️",
+    icon: '<i class="fa-solid fa-shield-halved"></i>',
     image: "https://images.unsplash.com/photo-1549006101-f2ea48c88f93?w=800&q=80",
     fullDesc: "Our professional security services provide comprehensive protection for your premises, assets, and personnel. We deploy trained, verified, and experienced security professionals who understand the importance of vigilance and customer service.",
     importance: "In today's world, security is not optional—it's essential. Professional security services protect your business from theft, vandalism, unauthorized access, and potential threats while ensuring a safe environment for employees and visitors.",
@@ -206,7 +206,7 @@ const services = [
     id: "housekeeping",
     name: "Housekeeping Services",
     shortDesc: "Professional cleaning and hygiene maintenance for spotless facilities",
-    icon: "🧹",
+    icon: '<i class="fa-solid fa-broom"></i>',
     image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80",
     fullDesc: "Our housekeeping services ensure your facility maintains the highest standards of cleanliness and hygiene. From daily cleaning to specialized deep-cleaning operations, we handle it all.",
     importance: "A clean workspace improves productivity, reduces health risks, and creates a positive impression on clients and visitors. Professional housekeeping is essential for maintaining hygiene standards and workplace morale.",
@@ -228,7 +228,7 @@ const services = [
     id: "maintenance",
     name: "Maintenance Services",
     shortDesc: "Electrical, mechanical, and plumbing support for smooth operations",
-    icon: "🔧",
+    icon: '<i class="fa-solid fa-screwdriver-wrench"></i>',
     image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=800&q=80",
     fullDesc: "Our maintenance services ensure your facility's infrastructure operates efficiently without interruptions. We provide skilled technicians for electrical, mechanical, and plumbing work.",
     importance: "Regular maintenance prevents costly breakdowns, extends equipment life, ensures safety compliance, and maintains operational continuity. Professional maintenance is critical for any modern facility.",
@@ -250,7 +250,7 @@ const services = [
     id: "pest-control",
     name: "Integrated Pest Management",
     shortDesc: "Site-specific pest control for a safe and hygienic environment",
-    icon: "🐛",
+    icon: '<i class="fa-solid fa-bug-slash"></i>',
     image: "https://images.unsplash.com/photo-1563207153-f403bf289096?w=800&q=80",
     fullDesc: "Our integrated pest management services protect your facility from all types of pests including insects, rodents, and birds using safe and effective methods.",
     importance: "Pest infestations can damage property, contaminate food, spread diseases, and harm your business reputation. Professional pest control ensures a safe, healthy, and pest-free environment.",
@@ -272,7 +272,7 @@ const services = [
     id: "gardening",
     name: "Gardening / Horticulture",
     shortDesc: "Professional landscaping and outdoor space maintenance",
-    icon: "🌿",
+    icon: '<i class="fa-solid fa-leaf"></i>',
     image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80",
     fullDesc: "Our horticulture services maintain beautiful, healthy outdoor spaces through professional gardening, landscaping, and plant care.",
     importance: "Well-maintained green spaces enhance aesthetic appeal, improve air quality, provide a pleasant environment, and create a positive first impression for visitors and employees.",
@@ -294,7 +294,7 @@ const services = [
     id: "pantry",
     name: "Pantry & Soft Services",
     shortDesc: "Pantry boys, office boys, and guest support services",
-    icon: "☕",
+    icon: '<i class="fa-solid fa-mug-hot"></i>',
     image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80",
     fullDesc: "Our pantry and soft services ensure smooth daily operations with trained staff for tea/coffee service, office support, and guest assistance.",
     importance: "Efficient pantry and support services improve workplace comfort, enhance productivity, and ensure professional guest handling, contributing to overall workplace satisfaction.",
@@ -316,7 +316,7 @@ const services = [
     id: "facility-teams",
     name: "Facility Management Teams",
     shortDesc: "Dedicated facility managers and admin executives for your premises",
-    icon: "👔",
+    icon: '<i class="fa-solid fa-user-tie"></i>',
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
     fullDesc: "Our facility management teams provide professional leadership and coordination for all facility operations, ensuring seamless service delivery.",
     importance: "Professional facility managers ensure coordinated operations, vendor management, compliance, cost optimization, and strategic planning for efficient facility performance.",
@@ -338,7 +338,7 @@ const services = [
     id: "technical-teams",
     name: "Technical & Engineering Teams",
     shortDesc: "Skilled technicians for electrical, HVAC, plumbing, and specialized work",
-    icon: "⚙️",
+    icon: '<i class="fa-solid fa-gears"></i>',
     image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80",
     fullDesc: "Our technical and engineering teams provide specialized skills for maintaining and operating building systems including electrical, HVAC, plumbing, fire safety, and more.",
     importance: "Skilled technical teams ensure critical building systems operate efficiently, prevent downtime, maintain safety standards, and handle complex technical requirements.",
@@ -506,42 +506,42 @@ const gallery = {
 
 const whyChooseUs = [
   {
-    icon: "👥",
+    icon: '<i class="fa-solid fa-users"></i>',
     title: "3000+ Trained Professionals",
     description: "Largest team of skilled facility management experts"
   },
   {
-    icon: "🏢",
+    icon: '<i class="fa-solid fa-building"></i>',
     title: "100+ Reputed Clients",
     description: "Trusted by leading corporate and residential clients"
   },
   {
-    icon: "🌍",
+    icon: '<i class="fa-solid fa-earth-asia"></i>',
     title: "Multi-State Operations",
     description: "Presence across major cities and states in India"
   },
   {
-    icon: "🏆",
+    icon: '<i class="fa-solid fa-trophy"></i>',
     title: "ISO & PSARA Certified",
     description: "International quality and security certifications"
   },
   {
-    icon: "📋",
+    icon: '<i class="fa-solid fa-clipboard-list"></i>',
     title: "SOP-Based Operations",
     description: "Standardized processes ensuring consistent quality"
   },
   {
-    icon: "💼",
+    icon: '<i class="fa-solid fa-briefcase"></i>',
     title: "Experienced Leadership",
     description: "Management team with global exposure and expertise"
   },
   {
-    icon: "⏰",
+    icon: '<i class="fa-solid fa-clock"></i>',
     title: "24/7 Support",
     description: "Round-the-clock assistance for all your needs"
   },
   {
-    icon: "✅",
+    icon: '<i class="fa-solid fa-circle-check"></i>',
     title: "Full Compliance",
     description: "Complete statutory and legal compliance maintained"
   }

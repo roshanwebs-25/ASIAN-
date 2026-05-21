@@ -698,3 +698,91 @@ function debounce(func, wait) {
 
 // Log page load
 console.log('ASIAN Security & Facility Services - Website Loaded Successfully');
+
+
+
+// ========================================
+// 🌟 LUXURY ENHANCEMENTS
+// ========================================
+
+// PRELOADER
+window.addEventListener('load', function() {
+  setTimeout(() => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) preloader.classList.add('loaded');
+  }, 1200);
+});
+
+// CUSTOM CURSOR
+function initCustomCursor() {
+  const dot = document.getElementById('cursorDot');
+  const ring = document.getElementById('cursorRing');
+  if (!dot || !ring) return;
+  
+  let mouseX = 0, mouseY = 0;
+  let ringX = 0, ringY = 0;
+  
+  document.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    dot.style.left = mouseX + 'px';
+    dot.style.top = mouseY + 'px';
+  });
+  
+  function animateRing() {
+    ringX += (mouseX - ringX) * 0.18;
+    ringY += (mouseY - ringY) * 0.18;
+    ring.style.left = ringX + 'px';
+    ring.style.top = ringY + 'px';
+    requestAnimationFrame(animateRing);
+  }
+  animateRing();
+  
+  // Hover effects
+  document.querySelectorAll('a, button, .card, .gallery-item, .filter-btn, .social-icon, input, select, textarea').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+  });
+}
+
+// SCROLL PROGRESS BAR
+function initScrollProgress() {
+  const progress = document.getElementById('scrollProgress');
+  if (!progress) return;
+  
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const percent = (scrollTop / docHeight) * 100;
+    progress.style.width = percent + '%';
+  });
+}
+
+// 3D TILT EFFECT ON CARDS
+function initTiltEffect() {
+  const tiltCards = document.querySelectorAll('.card, .value-card, .leader-card');
+  
+  tiltCards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = ((y - centerY) / centerY) * -3;
+      const rotateY = ((x - centerX) / centerX) * 3;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-12px)`;
+    });
+    
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+    });
+  });
+}
+
+// Initialize luxury features
+document.addEventListener('DOMContentLoaded', () => {
+  initCustomCursor();
+  initScrollProgress();
+  setTimeout(initTiltEffect, 500);
+});

@@ -6,15 +6,30 @@
   <meta name="description" content="Why choose ASIAN Security & Facility Services - 3000+ trained professionals, 100+ clients, ISO certified, full compliance, and 24/7 support.">
   <title>Why Choose Us - ASIAN Security & Facility Services</title>
   
-  <!-- Fonts -->
+  <!-- Premium Fonts: Cinzel + Cormorant Garamond + Manrope -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- LUXURY PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">ASIAN</div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
 
   <!-- NAVIGATION -->
   <nav class="navbar">
@@ -42,8 +57,8 @@
   <!-- PAGE HERO -->
   <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=80');">
     <div class="page-hero-content">
-      <p class="section-subtitle gold-text">WHY CHOOSE US</p>
-      <h1>Excellence in Every Service We Deliver</h1>
+      <p class="section-subtitle gold-text">Why Choose Us</p>
+      <h1><span class="gold-accent">Excellence</span> in Every Service We Deliver</h1>
       <p>Discover what makes ASIAN Security & Facility Services the preferred choice for integrated facility management across India.</p>
     </div>
   </section>
@@ -124,7 +139,7 @@
       <div class="grid-2" style="margin-top: 3rem;">
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">📋</div>
+            <div class="card-icon"><i class="fa-solid fa-clipboard-list"></i></div>
             <h3>SOP-Based Operations</h3>
             <p>Every service we deliver follows standardized operating procedures that ensure consistent quality, measurable outcomes, and accountability. Our SOPs cover recruitment, training, deployment, supervision, and quality audits.</p>
           </div>
@@ -132,7 +147,7 @@
         
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">🎓</div>
+            <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
             <h3>Continuous Training</h3>
             <p>We invest heavily in training and development programs for our workforce. From security protocols to technical skills, our professionals undergo regular training to stay updated with industry best practices.</p>
           </div>
@@ -140,7 +155,7 @@
         
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">✅</div>
+            <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
             <h3>Background Verification</h3>
             <p>All our employees undergo thorough background verification, police verification, and reference checks before deployment. We prioritize safety and trustworthiness in every hire.</p>
           </div>
@@ -148,7 +163,7 @@
         
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">💼</div>
+            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
             <h3>Dedicated Account Managers</h3>
             <p>Every client gets a dedicated account manager who serves as a single point of contact for all facility needs, escalations, and service coordination. We believe in personalized service delivery.</p>
           </div>
@@ -170,37 +185,37 @@
       
       <div class="grid-3">
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">📄</div>
+          <div class="value-icon"><i class="fa-solid fa-file-invoice"></i></div>
           <h4 style="color: var(--color-gold);">GST & Tax Compliance</h4>
           <p style="color: rgba(255,255,255,0.8);">Fully GST registered with transparent invoicing and complete tax compliance</p>
         </div>
         
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">🏥</div>
+          <div class="value-icon"><i class="fa-solid fa-hospital"></i></div>
           <h4 style="color: var(--color-gold);">PF & ESIC</h4>
           <p style="color: rgba(255,255,255,0.8);">Complete provident fund and employee insurance coverage for all staff</p>
         </div>
         
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">⚖️</div>
+          <div class="value-icon"><i class="fa-solid fa-scale-balanced"></i></div>
           <h4 style="color: var(--color-gold);">Labor Law Compliance</h4>
           <p style="color: rgba(255,255,255,0.8);">Adherence to minimum wages, working hours, and all labor regulations</p>
         </div>
         
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">🏪</div>
+          <div class="value-icon"><i class="fa-solid fa-store"></i></div>
           <h4 style="color: var(--color-gold);">Shop & Establishment</h4>
           <p style="color: rgba(255,255,255,0.8);">Valid shop and establishment licenses in all operational locations</p>
         </div>
         
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">🛡️</div>
+          <div class="value-icon"><i class="fa-solid fa-shield-halved"></i></div>
           <h4 style="color: var(--color-gold);">PSARA License</h4>
           <p style="color: rgba(255,255,255,0.8);">Licensed under Private Security Agencies Regulation Act for security operations</p>
         </div>
         
         <div class="value-card fade-up" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(212,175,55,0.3);">
-          <div class="value-icon">📊</div>
+          <div class="value-icon"><i class="fa-solid fa-chart-line"></i></div>
           <h4 style="color: var(--color-gold);">Audit Ready</h4>
           <p style="color: rgba(255,255,255,0.8);">Transparent operations with complete documentation ready for audits anytime</p>
         </div>
@@ -220,7 +235,7 @@
       <div class="grid-3">
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">🏢</div>
+            <div class="card-icon"><i class="fa-solid fa-building"></i></div>
             <h3>Corporate Offices</h3>
             <p>Complete facility management for IT parks, corporate offices, and business centers with professional security, housekeeping, and technical support.</p>
           </div>
@@ -228,7 +243,7 @@
         
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">🏘️</div>
+            <div class="card-icon"><i class="fa-solid fa-house-chimney"></i></div>
             <h3>Residential Complexes</h3>
             <p>Integrated services for gated communities including security, maintenance, housekeeping, gardening, and pest control.</p>
           </div>
@@ -236,7 +251,7 @@
         
         <div class="card fade-up">
           <div class="card-content">
-            <div class="card-icon">🏭</div>
+            <div class="card-icon"><i class="fa-solid fa-industry"></i></div>
             <h3>Industrial Facilities</h3>
             <p>Specialized facility management for manufacturing units, warehouses, and industrial estates with technical and security teams.</p>
           </div>
@@ -298,15 +313,15 @@
         
         <div class="footer-section">
           <h3>Contact Info</h3>
-          <p>📞 <a href="tel:+919392806881">+91 9392806881</a></p>
-          <p>📧 <a href="mailto:admin@asfs.services">admin@asfs.services</a></p>
-          <p>🌐 <a href="https://asfs.services" target="_blank">www.asfs.services</a></p>
-          <p>📍 Hyderabad, Telangana, India</p>
+          <p><i class="fa-solid fa-phone" style="color:var(--color-gold);margin-right:8px;"></i> <a href="tel:+919392806881">+91 9392806881</a></p>
+          <p><i class="fa-solid fa-envelope" style="color:var(--color-gold);margin-right:8px;"></i> <a href="mailto:admin@asfs.services">admin@asfs.services</a></p>
+          <p><i class="fa-solid fa-globe" style="color:var(--color-gold);margin-right:8px;"></i> <a href="https://asfs.services" target="_blank">www.asfs.services</a></p>
+          <p><i class="fa-solid fa-location-dot" style="color:var(--color-gold);margin-right:8px;"></i> Hyderabad, Telangana, India</p>
           
           <div class="social-links">
-            <a href="https://www.instagram.com/asian_facilityservices" target="_blank" class="social-icon">📷</a>
-            <a href="https://www.facebook.com/Asian-Security-Facility-Services" target="_blank" class="social-icon">📘</a>
-            <a href="#" target="_blank" class="social-icon">💼</a>
+            <a href="https://www.instagram.com/asian_facilityservices" target="_blank" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/Asian-Security-Facility-Services" target="_blank" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
           </div>
         </div>
       </div>
@@ -318,10 +333,10 @@
   </footer>
 
   <!-- WHATSAPP FLOATING BUTTON -->
-  <a href="#" class="whatsapp-float" aria-label="Contact via WhatsApp">💬</a>
+  <a href="#" class="whatsapp-float" aria-label="Contact via WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 
   <!-- SCROLL TO TOP -->
-  <button class="scroll-to-top" aria-label="Scroll to top">↑</button>
+  <button class="scroll-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
 
   <!-- SCRIPTS -->
   <script src="data.js"></script>
